@@ -1,0 +1,35 @@
+{
+  "id": "/",
+  "name": "FANTORIA – World of Adventure",
+  "short_name": "FANTORIA",
+  "description": "Stylized 3D ochiq dunyo Fantasy RPG o‘yini. 100% offline ishlaydi: 5 hudud, 14 kasb, jang, crafting, qurilish va topshiriqlar.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "theme_color": "#172A45",
+  "background_color": "#172A45",
+  "categories": ["games", "role-playing", "adventure"],
+  "lang": "uz",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

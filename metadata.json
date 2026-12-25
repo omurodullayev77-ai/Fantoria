@@ -1,0 +1,6 @@
+{
+  "name": "FANTORIA – World of Adventure",
+  "description": "Rang-barang stylized 3D ochiq dunyo Fantasy RPG o‘yini (1-bosqich: Greenhaven vodiysi, qahramon, uchinchi shaxs kamerasi, yurish/yugurish/sakrash, sensorli boshqaruv va offline saqlash).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

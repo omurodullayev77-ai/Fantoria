@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    background-color: #172a45;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: none;
+  }
+}
+
+.font-display {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-text-shadow {
+  text-shadow:
+    0 2px 4px rgba(16, 27, 60, 0.85),
+    0 0 1px rgba(16, 27, 60, 0.95);
+}
+
+.panel-surface {
+  background: rgba(23, 42, 69, 0.9);
+  border: 1.5px solid rgba(255, 211, 107, 0.42);
+  box-shadow:
+    0 12px 32px rgba(10, 20, 38, 0.48),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.panel-subtle {
+  background: rgba(23, 42, 69, 0.78);
+  border: 1px solid rgba(203, 215, 229, 0.28);
+  box-shadow: 0 6px 18px rgba(10, 20, 38, 0.34);
+}
